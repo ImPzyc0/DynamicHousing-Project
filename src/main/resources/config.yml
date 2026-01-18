@@ -1,0 +1,74 @@
+#The regions in which you can claim a plot, the 3d cuboid will be between the 2 locations
+housing-regions:
+  treeworld:
+    locmin:
+      world-name: "world"
+      x: -100
+      y: 0
+      z: -100
+    locmax:
+      world-name: "world"
+      x: 100
+      y: 100
+      z: 100
+
+#How big the plots should be. Only whole numbers that can be divided by 2!
+plot-settings:
+  large-x-size: 32
+  large-y-size: 16
+  large-z-size: 32
+  medium-x-size: 16
+  medium-y-size: 16
+  medium-z-size: 16
+  small-x-size: 8
+  small-y-size: 16
+  small-z-size: 8
+  #After how many ticks the plot should be deleted(If the player doesnt have any of the permissions to stay longer). 20 ticks = 1 second. If the Player rejoins before the plot was deleted, it won't be deleted
+  remove-after-ticks: 60
+
+#The Plots lowest y (Depths) is a few blocks below the player, so that he can destroy the floor.
+#This sets how many blocks beneath the player the Plot will be made.
+under-player: 2
+
+#How many blocks Plots have to have to eachother. At least 2 is recommended
+plot-distance: 3
+
+#The amount of players with a role in the Plot, does NOT include the owner
+player-plot-role-amount: 10
+
+#The name of the world where the buildings are saved in(Not already existing, will be created automatically)
+buildings-world-name: buildingsworld
+
+#The permissions for the 12 hours. Every permissions is 1 hour.
+#To set the prices, use these commands:
+#/plot stayprice <number 1-12>
+#The value of the price will be set to the item in your main hand. The changes are instant in-game, no need to reload the server.
+#The cost will be saved in the data.yml file
+#I didnt put the costs in the config to ensure 100% that the item can be set, as it would take a lot of arguments to make a complete item via the config.
+
+#The permissions to stay in the world. Can only be named once, after that it will probably be buggy, so decide the names before putting it on for the first time
+buildings-stay-permissions:
+  '1': house.offlinetime.1
+  '2': house.offlinetime.2
+  '3': house.offlinetime.3
+  '4': house.offlinetime.4
+  '5': house.offlinetime.5
+  '6': house.offlinetime.6
+  '7': house.offlinetime.7
+  '8': house.offlinetime.8
+  '9': house.offlinetime.9
+  '10': house.offlinetime.10
+  '11': house.offlinetime.11
+  '12': house.offlinetime.12
+
+#The amount of ticks between every save reset. All current data gets saved, and will be used when needed, to minimize the start and loading times, but aswell minimize usage of getting info from yml files
+#12 hours (864000 ticks, 20 ticks = 1 second) is recommended
+ticks-between-saves: 864000
+
+#To change the plot prices, use these 3 op-only commands:
+#/plot smallplotprice
+#/plot mediumplotprice
+#/plot largeplotprice
+#The value of the price will be set to the item in your main hand. The changes are instant in-game, no need to reload the server.
+#They will be saved in the data file as it is not possible to change values in the config via a Plugin.
+#I didnt put them in the config to ensure 100% that the item can be set, as it would take a lot of arguments to make a complete item via the config.

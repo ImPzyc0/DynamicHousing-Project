@@ -1,0 +1,11 @@
+name: DynamicHousing
+version: ${project.version}
+main: com.plugin.dynamichousing.DynamicHousing
+api-version: 1.17
+author: ImPzyc0
+commands:
+  plot:
+    description: All plots commands start with /plot. Do /plot help or /plot help create for more info!
+
+depend:
+  - FastAsyncWorldEdit
